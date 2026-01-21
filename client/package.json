@@ -1,0 +1,20 @@
+{
+  "name": "client",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-basic-ssl": "^2.1.4",
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "mediasoup-client": "^3.18.3",
+    "selfsigned": "^5.5.0",
+    "socket.io-client": "^4.8.3"
+  }
+}
