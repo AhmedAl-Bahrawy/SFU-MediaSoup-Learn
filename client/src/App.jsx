@@ -1,7 +1,7 @@
 import './App.css'
 import { Routes, Route } from 'react-router-dom'
-import Lobby from '../screens/Lobby'
-import Room from '../screens/Room'
+import Lobby from './screens/Lobby'
+import Room from './screens/Room'
 function App() {
 
   return (

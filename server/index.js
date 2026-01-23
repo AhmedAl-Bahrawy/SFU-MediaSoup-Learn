@@ -17,4 +17,13 @@ io.on("connection", (socket) => {
         socket.emit("room:join", data);
         socket.broadcast.to(room).emit("user:joined", { email, id: socket.id });
     });
+
+    socket.on("user:call", ({ to, offer }) => {
+        io.to(to).emit("incomming:call", { from: socket.id, offer });
+
+    });
+
+    socket.on("call:accepted", ({ to, ans }) => {
+        io.to(to).emit("call:accepted", { from: socket.id, ans });
+    });
 });
